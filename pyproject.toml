@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sca-ai-guard"
+version = "0.1.0"
+description = "Reachability-aware Software Composition Analysis (SCA) and AI Security CLI scanner with CycloneDX SBOM and SARIF output."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Kasun Chamal Bandara Konara Hamillage" }
+]
+keywords = ["devsecops", "sca", "sbom", "ai-security", "sarif", "supply-chain-security", "owasp-llm"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Topic :: Security",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+dependencies = []
+
+[project.scripts]
+sca-ai-guard = "sca_ai_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
