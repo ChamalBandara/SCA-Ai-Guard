@@ -1,0 +1,26 @@
+{
+  "advisories": [
+    {
+      "id": "GHSA-example-pyyaml-rce",
+      "package": "PyYAML",
+      "ecosystem": "PyPI",
+      "affected_versions": ["5.3.1"],
+      "severity": "CRITICAL",
+      "summary": "Example advisory: Arbitrary code execution in PyYAML < 5.4 via FullLoader.",
+      "fixed_version": "5.4",
+      "aliases": ["CVE-2020-14343"],
+      "references": ["https://osv.dev/vulnerability/PYSEC-2020-96"]
+    },
+    {
+      "id": "GHSA-example-urllib3-unused",
+      "package": "urllib3",
+      "ecosystem": "PyPI",
+      "affected_versions": ["1.26.4"],
+      "severity": "MEDIUM",
+      "summary": "Example advisory: Unreachable dependency in sample app to demonstrate reachability filtering.",
+      "fixed_version": "1.26.18",
+      "aliases": ["CVE-2023-43804"],
+      "references": ["https://osv.dev/vulnerability/GHSA-v845-jxx5-vc9f"]
+    }
+  ]
+}
